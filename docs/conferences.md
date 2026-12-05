@@ -87,6 +87,9 @@ Seoul National University, Seoul (Korea), 15-19 February 2027
 [CERN Winter School on Supergravity, Strings and Gauge Theory 2027](https://indico.cern.ch/event/1723862/)    
 CERN, Geneva (Switzerland), 8 February - 12 February 2027
 
+[Black holes and Quantum Gravity: from bulk to boundary](https://sites.google.com/view/bulktoboundary/home)
+Université Libre de Bruxelles, Brussels (Belgium), 8-10 February 2027
+
 [Iberian Strings 2027](https://sites.google.com/view/iberianstrings2027/home?authuser=3)   
 Instituto Superior Técnico, Lisbon (Portugal), 19-21 January 2027
 
