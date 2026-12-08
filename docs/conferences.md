@@ -33,9 +33,6 @@ Durham University (UK), 26-30 July 2027
 [Observers, calculable models, and path integrals in cosmology](https://indico.epfl.ch/event/22/)  
 Bernoulli Center for Fundamental Studies, EPFL (Lausanne, Switzerland), 26-30 July 2027
 
-[Bootstrap 2027](https://indico.in2p3.fr/event/41391/)    
-Paris (France),  21 June — 2 July 2027
-
 [String-Math 2027](https://stringmath2027.phys.vt.edu)  
 Virginia Tech (US), 19-23 July 2027
 
@@ -47,6 +44,9 @@ Masaryk University, Brno (Czech Republic), 5-9 July 2027
 
 String Pheno 2027  
 Oxford (UK), 5-9 July 2027
+
+[Bootstrap 2027](https://indico.in2p3.fr/event/41391/)    
+Paris (France),  21 June — 2 July 2027
 
 Quantum Information in Quantum Gravity 2027 (QIQG2027)  
 YITP, Kyoto (Japan), 14-19 June 2027
