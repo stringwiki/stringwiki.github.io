@@ -18,7 +18,7 @@ Heidelberg (Germany), 13-17 September 2027
 Strings 2027  
 Hamburg (Germany), 6-10 September 2027
 
-Eurostrings 2027  
+[Eurostrings 2027](https://www.euro-strings.eu/)  
 Birmingham (UK), August 31 - September 3, 2027
 
 Bridging the Gap between Black Holes, Holography and the Swampland  
