@@ -63,7 +63,7 @@ Institut Pascal, Orsay (France), 7-18 June 2027
 Swampland School  
 CERN, Geneva (Switzerland), 7-8 June 2027
 
-Strings, Symmetries, and Singularities  
+[Strings, Symmetries, and Singularities](https://indico.mitp.uni-mainz.de/event/481/)    
 MITP, Mainz (Germany), 31 May - 4 June 2027
 
 YITP long term workshop: Quantum Information and Gravitational Holography  
