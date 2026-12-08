@@ -101,6 +101,9 @@ KAIST, Daejeon (Korea), 11-22 Jan 2027
 
 
 ## 2026
+[NCTS-Osaka Workshop on High Energy Physics and Gravity](https://phys.ncts.ntu.edu.tw/act/actnews/NSYSU-NCTS-OSAKA-Joint-Workshop-on-High-Energy-Physics-and-Gravity-94785169/home) 
+NSYSU (Taiwan), December 22–24, 2026
+
 [String Data 2026](https://rakkyeongseong.github.io/stringdata2026/)  
 Ulsan National Institute of Science and Technology (UNIST), Ulsan (South Korea), 9 - 11 December 2026
 
