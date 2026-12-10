@@ -78,6 +78,9 @@ Institut de Mathematiques de Bourgogne, April 27-29, 2027
 [Thermal quantum fields, holography and black holes](https://www.ggi.infn.it/showevent.pl?id=565)  
 GGI, Florence (Italy), 5 April - 7 May 2027
 
+[Spring School on Superstring Theory and Related Topics](https://indico.ictp.it/event/11419)  
+ICTP, Trieste (Italy), 5-9 April 2027
+
 [Workshop on String Field Theory and related aspects](https://www.theorie.physik.uni-muenchen.de/activities/workshops/sft_2027/index.html)    
 Arnold Sommerfeld Center for Theoretical Physics, Munich (Germany), April 5-9, 2027
 
