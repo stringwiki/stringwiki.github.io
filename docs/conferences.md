@@ -84,6 +84,9 @@ ICTP, Trieste (Italy), 5-9 April 2027
 [Workshop on String Field Theory and related aspects](https://www.theorie.physik.uni-muenchen.de/activities/workshops/sft_2027/index.html)    
 Arnold Sommerfeld Center for Theoretical Physics, Munich (Germany), April 5-9, 2027
 
+[Black holes, detectors and holography](https://bhdh-workshop.github.io/black-holes-workshop/)
+Trieste (Italy), 8-19 March 2027
+
 [Aspects of Supersymmetric Quantum Field Theories 2027](https://sites.google.com/snu.ac.kr/susyqft2027/)    
 Seoul National University, Seoul (Korea), 15-19 February 2027
 
