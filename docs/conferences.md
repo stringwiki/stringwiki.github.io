@@ -48,7 +48,7 @@ Oxford (UK), 5-9 July 2027
 [Bootstrap 2027](https://indico.in2p3.fr/event/41391/)    
 Paris (France),  21 June — 2 July 2027
 
-Quantum Information in Quantum Gravity 2027 (QIQG2027)  
+[Quantum Information in Quantum Gravity 2027 (QIQG2027)](https://www2.yukawa.kyoto-u.ac.jp/~extremeuniverse/en/qiqg2027/)  
 YITP, Kyoto (Japan), 14-19 June 2027
 
 CERN TH Institute on the Swampland  
@@ -66,7 +66,7 @@ CERN, Geneva (Switzerland), 7-8 June 2027
 [Strings, Symmetries, and Singularities](https://indico.mitp.uni-mainz.de/event/481/)    
 MITP, Mainz (Germany), 31 May - 4 June 2027
 
-YITP long term workshop: Quantum Information and Gravitational Holography  
+[YITP long term workshop: Quantum Information and Gravitational Holography](https://www2.yukawa.kyoto-u.ac.jp/~qigh2027/)  
 YITP, Kyoto (Japan), 24 May - 26 June 2027
 
 Strings and Geometry 2027    
