@@ -69,6 +69,9 @@ MITP, Mainz (Germany), 31 May - 4 June 2027
 YITP long term workshop: Quantum Information and Gravitational Holography  
 YITP, Kyoto (Japan), 24 May - 26 June 2027
 
+[ALPS IV: Modern perspectives on quantum dynamics: open systems, black holes and measurements](https://indico.global/event/16858/)
+SwissMAP Research Station (SRS), Les Diablerets (Switzerland), 23-28 May 2027
+
 Strings and Geometry 2027    
 Peking University, Beijing (China), 11-14 May 2027
 
